@@ -1,0 +1,161 @@
+[
+  {
+    "fields": [
+      {
+        "fields": [
+          {
+            "name": "en",
+            "type": "string",
+            "title": "English"
+          },
+          {
+            "name": "ar",
+            "type": "string",
+            "title": "Arabic (RTL)"
+          },
+          {
+            "name": "fr",
+            "type": "string",
+            "title": "French"
+          }
+        ],
+        "name": "title",
+        "type": "object",
+        "title": "Product Name"
+      },
+      {
+        "options": {
+          "source": "title.en",
+          "maxLength": 96
+        },
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "custom"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "slug",
+        "type": "slug",
+        "title": "URL Slug"
+      },
+      {
+        "options": {
+          "hotspot": true
+        },
+        "name": "mainImage",
+        "type": "image",
+        "title": "Product Image (High Res)"
+      },
+      {
+        "options": {
+          "list": [
+            {
+              "title": "0W-20",
+              "value": "0w20"
+            },
+            {
+              "title": "5W-30",
+              "value": "5w30"
+            },
+            {
+              "title": "10W-40",
+              "value": "10w40"
+            },
+            {
+              "title": "15W-40",
+              "value": "15w40"
+            },
+            {
+              "title": "20W-50",
+              "value": "20w50"
+            }
+          ]
+        },
+        "name": "viscosity",
+        "type": "string",
+        "title": "Viscosity (e.g., 5W-30)"
+      },
+      {
+        "fields": [
+          {
+            "name": "en",
+            "type": "text",
+            "title": "English"
+          },
+          {
+            "name": "ar",
+            "type": "text",
+            "title": "Arabic"
+          },
+          {
+            "name": "fr",
+            "type": "text",
+            "title": "French"
+          }
+        ],
+        "name": "description",
+        "type": "object"
+      },
+      {
+        "name": "specifications",
+        "type": "file",
+        "title": "Technical Specifications (PDF/SDS)"
+      },
+      {
+        "fields": [
+          {
+            "name": "metaTitle",
+            "type": "string"
+          },
+          {
+            "name": "metaDescription",
+            "type": "text"
+          }
+        ],
+        "name": "seo",
+        "type": "object",
+        "title": "SEO Settings"
+      }
+    ],
+    "name": "product",
+    "type": "document",
+    "title": "Lubricant Product"
+  },
+  {
+    "fields": [
+      {
+        "fields": [
+          {
+            "name": "en",
+            "type": "string",
+            "title": "English"
+          },
+          {
+            "name": "ar",
+            "type": "string",
+            "title": "Arabic"
+          },
+          {
+            "name": "fr",
+            "type": "string",
+            "title": "French"
+          }
+        ],
+        "name": "title",
+        "type": "object",
+        "title": "Category Name"
+      },
+      {
+        "name": "icon",
+        "type": "image",
+        "title": "Category Icon (e.g. Car or Truck icon)"
+      }
+    ],
+    "name": "category",
+    "type": "document"
+  }
+]

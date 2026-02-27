@@ -1,4 +1,13 @@
 export const dynamic = 'force-dynamic'
+export const runtime = 'nodejs'
+
+import { NextStudio } from 'next-sanity/studio'
+import config from '../../../../sanity.config' // verify this path is correct
+
+export default function StudioPage() {
+  return <NextStudio config={config} />
+}
+export const dynamic = 'force-dynamic'
 import { client } from '@/sanity/lib/client'
 import Image from 'next/image'
 
